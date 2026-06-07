@@ -21,7 +21,7 @@ EV_project/
 │       └── jpl_data             # Daily EV charging power dataset from JPL site
 │
 ├── main.ipynb                   # Primary Jupyter Notebook containing data pipeline, training, and evaluation
-└── README.md                    # Project documentation (this file)
+└── README.md                    # Project documentation
 ```
 
 ---
